@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://al-homsi-aluminium.vercel.app/sitemap.xml
